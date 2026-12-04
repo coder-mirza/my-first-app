@@ -2,6 +2,6 @@
   "name": "my-first-app",
   "version": "1.0.0",
   "scripts": {
-    "build": "echo done"
+    "build": "mkdir -p dist && cp index.html dist/"
   }
 }
